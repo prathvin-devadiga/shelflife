@@ -1,0 +1,42 @@
+* { box-sizing: border-box; margin: 0; }
+body { font-family: system-ui, -apple-system, sans-serif; background: #f4f7f2; color: #1c2b1c; }
+
+.app { max-width: 1100px; margin: 0 auto; padding: 24px; }
+
+header { text-align: center; margin-bottom: 28px; }
+header h1 { font-size: 2.2rem; color: #2e7d32; }
+header p { color: #5c6f5c; margin: 8px 0 16px; }
+header input {
+  padding: 10px 14px; border: 1px solid #cfdccf; border-radius: 8px; width: 260px;
+}
+
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 18px; }
+.empty { grid-column: 1/-1; text-align: center; color: #7a8a7a; padding: 40px; }
+
+.card { background: white; border-radius: 14px; padding: 18px; box-shadow: 0 2px 10px rgba(30,60,30,.08); display: flex; flex-direction: column; gap: 10px; }
+.card-top { display: flex; justify-content: space-between; align-items: center; }
+.badge { background: #e8f5e9; color: #2e7d32; font-size: .75rem; padding: 3px 10px; border-radius: 99px; text-transform: capitalize; }
+.timer { font-size: .8rem; color: #d84315; font-weight: 600; }
+.card h3 { font-size: 1.1rem; }
+.store { color: #7a8a7a; font-size: .85rem; }
+
+.price-row { display: flex; align-items: baseline; gap: 8px; }
+.price { font-size: 1.5rem; font-weight: 700; color: #2e7d32; }
+.original { text-decoration: line-through; color: #9aaa9a; }
+.discount { background: #d84315; color: white; font-size: .75rem; padding: 2px 8px; border-radius: 99px; }
+.stock { font-size: .8rem; color: #7a8a7a; }
+
+.actions { display: flex; gap: 8px; }
+.actions input { width: 64px; padding: 8px; border: 1px solid #cfdccf; border-radius: 8px; }
+.actions button {
+  flex: 1; padding: 10px; border: none; border-radius: 8px; background: #2e7d32; color: white; font-weight: 600; cursor: pointer;
+}
+.actions button:disabled { background: #b9c8b9; cursor: not-allowed; }
+
+.toasts { position: fixed; bottom: 20px; right: 20px; display: flex; flex-direction: column; gap: 8px; }
+.toast { padding: 12px 16px; border-radius: 10px; color: white; font-size: .9rem; box-shadow: 0 4px 12px rgba(0,0,0,.15); }
+.toast.drop { background: #ef6c00; }
+.toast.new { background: #1565c0; }
+.toast.ok { background: #2e7d32; }
+.toast.err { background: #c62828; }
+.toast.info { background: #546e7a; }
