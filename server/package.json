@@ -1,0 +1,20 @@
+{
+  "name": "shelflife-server",
+  "version": "1.0.0",
+  "description": "ShelfLife — Dynamic Food Rescue Pricing Engine (backend)",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "seed": "node seed.js",
+    "decay": "node services/decayWorker.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mongoose": "^8.4.0",
+    "socket.io": "^4.7.5"
+  }
+}
